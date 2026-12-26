@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Tennish.md</title>
+<title>Tennish.html.md</title>
 <meta http-equiv="Content-type" content="text/html;charset=UTF-8">
 
 <style>
@@ -365,6 +365,18 @@ code {
           : 'default'
     });
   </script>
+<!DOCTYPEhtml>
+<html>
+<head>
+&lt;title>Tennish.md&lt;/title>
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+
+
+
+
+</head>
+<body>
+  
 <h1> Tennish</h1>
 <link rel="stylesheet" href="style.css">
 <div align="center">
@@ -528,19 +540,19 @@ code {
     <span class="hljs-type">float</span> g = CourtConst::GRAVITY * m_gravityScale;
     <span class="hljs-type">float</span> h = m_ballPosition.y - CourtConst::GROUND_Y;
     <span class="hljs-keyword">if</span> (h &lt; <span class="hljs-number">0.0f</span>) h = <span class="hljs-number">0.0f</span>;
+<pre><code>&lt;span class=&quot;hljs-comment&quot;&gt;//着地するまでの時間を計算する&lt;/span&gt;
+&lt;span class=&quot;hljs-type&quot;&gt;float&lt;/span&gt; disc = m_ballSpeed.y * m_ballSpeed.y - &lt;span class=&quot;hljs-number&quot;&gt;2.0f&lt;/span&gt; * g * h;
+&lt;span class=&quot;hljs-type&quot;&gt;float&lt;/span&gt; t = (-m_ballSpeed.y - &lt;span class=&quot;hljs-built_in&quot;&gt;sqrtf&lt;/span&gt;(disc)) / g;
 
-    <span class="hljs-comment">//着地するまでの時間を計算する</span>
-    <span class="hljs-type">float</span> disc = m_ballSpeed.y * m_ballSpeed.y - <span class="hljs-number">2.0f</span> * g * h;
-    <span class="hljs-type">float</span> t = (-m_ballSpeed.y - <span class="hljs-built_in">sqrtf</span>(disc)) / g;
-
-    <span class="hljs-comment">//着地点の座標を計算する</span>
-    <span class="hljs-keyword">return</span> <span class="hljs-built_in">Vector3</span>(
-        m_ballPosition.x + m_ballSpeed.x * t
-            + <span class="hljs-number">0.5f</span> * m_curveAccelX * t * t,
-        CourtConst::GROUND_Y,
-        m_ballPosition.z + m_ballSpeed.z * t
-    );
-}
+&lt;span class=&quot;hljs-comment&quot;&gt;//着地点の座標を計算する&lt;/span&gt;
+&lt;span class=&quot;hljs-keyword&quot;&gt;return&lt;/span&gt; &lt;span class=&quot;hljs-built_in&quot;&gt;Vector3&lt;/span&gt;(
+    m_ballPosition.x + m_ballSpeed.x * t
+        + &lt;span class=&quot;hljs-number&quot;&gt;0.5f&lt;/span&gt; * m_curveAccelX * t * t,
+    CourtConst::GROUND_Y,
+    m_ballPosition.z + m_ballSpeed.z * t
+);
+</code></pre>
+<p>}</p>
 </div></code></pre>
 <p>■ 実装コード：予測地点を利用したCPUの移動（Enemy.cpp）</p>
 <p>CPUはボールがバウンドする前は予測した着地点を目標に移動し、バウンド後はボールの現在位置を目標に移動します</p>
@@ -548,6 +560,8 @@ code {
     ? m_ball-&gt;<span class="hljs-built_in">PredictLanding</span>()
     : m_ball-&gt;<span class="hljs-built_in">GetPosition</span>();
 </div></code></pre>
+</body>
+</html>
 
 </body>
 </html>
