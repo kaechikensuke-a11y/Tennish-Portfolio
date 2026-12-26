@@ -3,7 +3,7 @@
 <link rel="stylesheet" href="style.css">
 
 <div align="center">
-    <img src="sprite/Tennishロゴ.png" width="700">
+    <img src="sprite/Tennish.png" width="700">
 </div>
 
 <h2>河原電子ビジネス専門学校　ゲームクリエイター科
@@ -143,7 +143,7 @@ A/B/X/Yいずれかのボタンを長押しすると段階ごとにチャージ�
 先に２セット先取することで勝利になります。
 </h2>
 <div align="center">
-    <img src="sprite/プレイ画面.png" width="700">
+    <img src="sprite/PlayMovie.png" width="700">
 </div>
 
 <h1>ゲームの特徴</h1>
@@ -157,22 +157,22 @@ A/B/X/Yいずれかのボタンを長押しすると段階ごとにチャージ�
 <table>
   <tr>
     <td align="center">
-      <img src="sprite/通常.png" width="200" height="200">
+      <img src="sprite/Shot.png" width="200" height="200">
       <br>
       <b>通常ショット</b>
     </td>
     <td align="center">
-      <img src="sprite/カーブ.png" width="200" height="200">
+      <img src="sprite/Curve.png" width="200" height="200">
       <br>
       <b>カーブショット</b>
     </td>
     <td align="center">
-      <img src="sprite/ドライブ.png" width="200" height="200">
+      <img src="sprite/Drive.png" width="200" height="200">
       <br>
       <b>ドライブショット</b>
     </td>
     <td align="center">
-      <img src="sprite/ドロップ.png" width="200" height="200">
+      <img src="sprite/Drop.png" width="200" height="200">
       <br>
       <b>ドロップショット</b>
     </td>
@@ -185,17 +185,17 @@ A/B/X/Yいずれかのボタンを長押しすると段階ごとにチャージ�
 <table>
   <tr>
     <td align="center">
-      <img src="sprite/Lv.1.png" width="200" height="200">
+      <img src="sprite/FirstLevel.png" width="200" height="200">
       <br>
       <b>レベル1</b>
     </td>
     <td align="center">
-      <img src="sprite/Lv.2.png" width="200" height="200">
+      <img src="sprite/SecondLevel.png" width="200" height="200">
       <br>
       <b>レベル2</b>
     </td>
     <td align="center">
-      <img src="sprite/Lv.3.png" width="200" height="200">
+      <img src="sprite/ThirdLevel.png" width="200" height="200">
       <br>
       <b>レベル3</b>
     </td>
